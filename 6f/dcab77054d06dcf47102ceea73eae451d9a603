@@ -1,0 +1,19 @@
+README.md
+  s_4a2469141c43d4::t_b8e4c2cef3b3a0 89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6fdcab77054d06dcf47102ceea73eae451d9a603",
+  "prompts": {},
+  "sessions": {
+    "s_4a2469141c43d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fe1-c1f0-7743-bf81-07fae0200d5d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
